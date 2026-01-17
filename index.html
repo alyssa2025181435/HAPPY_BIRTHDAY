@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Prove It 💖</title>
+<style>
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffccd5, #fff0f5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+
+  .box {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  }
+
+  h1 {
+    color: #e91e63;
+    margin-bottom: 10px;
+  }
+
+  p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  input {
+    width: 100%;
+    padding: 11px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+  }
+
+  button {
+    background: #e91e63;
+    color: white;
+    border: none;
+    padding: 11px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+  button:hover {
+    background: #d81b60;
+  }
+
+  .error {
+    color: #ff1744;
+    margin-top: 12px;
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<div class="box">
+  <h1>💖 Are You My Baby?</h1>
+  <p>
+    If you are <b>my baby</b>, prove it to me by logging in hihihiks 
+  </p>
+
+  <input type="text" id="name" placeholder="Your Full Name">
+  <input type="password" id="password" placeholder="Password (00/00/0000)">
+
+  <button onclick="checkLogin()">Prove It 💌</button>
+  <div class="error" id="error"></div>
+</div>
+
+<script>
+function checkLogin() {
+  const password = document.getElementById("password").value;
+
+  if (password === "18/01/2004") {
+    window.location.href = "card.html";
+  } else {
+    document.getElementById("error").innerText =
+      "Hmm… my baby should know this 🤍";
+  }
+}
+</script>
+
+</body>
+</html>
